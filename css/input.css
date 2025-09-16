@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: millik;
+    src: url("/fonts/Millik.otf");
+}
+
+@font-face {
+    font-family: moderat;
+    src: url("/fonts/Moderat.otf");
+}
+
+@theme {
+    --color-mycolor: #344feb;
+    --color-primarycolor: black;
+    --color-navlist: #262c55;
+    --color-buttonbg: '#c3c4c7';
+    --color-headcol: #fb9129;
+    --color-linkorange: #Fb4e20;
+    --color-contentbg: #f8fafd;
+    --color-headgreen: #35a162;
+    --color-headpink: #f1a5c2;
+    --drop-shadow-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+    --drop-shadow-boxshadow: 0px 25px 50px rgba(0, 0, 0, .8);
+    --shadow-3xl: 0px 25px 50px rgba(29, 29, 29, .5);
+    --font-headfont: millik;
+    --font-mymoderat: moderat;
+}

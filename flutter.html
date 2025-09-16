@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flutterwave website</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <style>
+            .card-container:hover .card:nth-child(1):hover ~ .card:nth-child(2) {
+                transform: translateX(37%);
+                transition: transform .8s cubic-bezier(0.16, 1, 0.3, 1);
+            }
+
+            .card-container:hover .card:nth-child(2):hover ~ .card:nth-child(3) {
+                transform: translateX(37%);
+                transition: transform .8s cubic-bezier(0.16, 1, 0.3, 1);
+            }
+
+            .card {
+                transform: translateX(0); 
+                transition: transform .8s cubic-bezier(0.16, 1, 0.3, 1);
+            }
+
+            .globeimg {
+                display: flex;
+                box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+            }
+            
+            .globeimg img {
+                transform: scale(1.3);
+                transform: scaleX(1.8);
+                animation: spinglob 20s linear infinite;
+            }
+
+            @keyframes spinglobe {
+                0% {
+                    transform: translateX(0);
+                }
+                100% {
+                    transform: translateX(-100%);
+                }
+            }
+        </style>
+    </head>
+
+    <body class="bg-white overflow-x-hidden">
+        <navbar class="flex px-[200px] py-[28px] justify-between">
+            <img src="Tailwindimages\flutterLogo.png" style="width:130px; height:22px; display:flex; margin-top:4px;">
+            <ul class="flex list-none cursor-pointer h-[40px] gap-7 mt-2 font-semibold text-navlist-500 text-[12px]">
+                <li>Enterprise</li>
+                <li>SME</li>
+                <li>Personal</li>
+                <li>Resources</li>
+                <li>Developers</li>
+                <li>Company</li>
+            </ul>
+            <button class="bg-gray-200 border-black-1  rounded-[10px] text-[11px] font-medium w-[115px] h-[40px]">Sign in</button>
+        </navbar>
+
+        <div>
+            <h4 class="font-extrabold text-[77px] ml-[200px] mb-[-30px] text-[#fb9129] ">Endless</h4>
+            <h4 class="font-extrabold text-[77px] ml-[200px] mb-[-40px] text-[#fb9129] ">Possibilities</h4>
+            <h4 class="font-extrabold text-[77px] ml-[200px] mb-[17px]">for all</h4>
+            <p class="text-[18px] font-300 pr-[570px] pl-[200px]">Empowering businesses of all sizes with
+                seamless payment solutions tailored for enterprises, startups, and emerging markets.
+            </p>
+            <div class="flex gap-[18px] pl-[200px] pt-[30px]">
+                <button class="w-[165px] h-[50px] rounded-[10px] bg-black text-white text-[12px] font-bold">Create a free account</button>
+                <button class="w-[120px] h-[50px] rounded-[10px] bg-gray-200 text-black text-[12px] font-semibold font-[moderat, sans-serif]">Contact sales</button>
+            </div>
+        </div>
+
+        <div class="flex gap-[45px]">
+            <img src="Tailwindimages\flutter1.png" style="width: 720px; height:600px; margin-top:80px;">
+            <div class="block">
+                <img src="Tailwindimages\flutter2.png" style="width:500px; height:75%; height:540px; margin-top:-80px;">
+                <p class="pr-[200px] mt-[50px] font-[400]">Send money home to loved ones, sell online as a small business, process global payments
+                   as an enterprise, build financial products as a startup. With Flutterwave, the question
+                   isn't what's possible—it is: what isn't?
+                </p>
+            </div>
+        </div>
+
+        <div class="mt-[100px] pl-[200px]">
+            <p class="font-semibold">We are trusted by leading businesses across different sectors</p>
+        </div>
+        <div class="flex gap-[35px] mt-[30px] mb-[150px] pl-[200px]">
+            <img src="Tailwindimages\uber.png" style="width:60px; height:23px;">
+            <img src="Tailwindimages\MTN.png" style="width:55px; height:25px;">
+            <img src="Tailwindimages\chipper.png" style="width:100px; height:23px;">
+            <img src="Tailwindimages\piggyvest.png" style="width:120px; height:25px;">
+            <img src="Tailwindimages\wise.png" style="width:80px; height:21px;">
+            <img src="Tailwindimages\microsoft.png" style="width:120px; height:26px;">
+            <img src="Tailwindimages\airpiece.png" style="width:120px; height:25px;">
+        </div>
+        <h4 class="font-extrabold text-[63px] ml-[200px] mb-[-20px] text-black ">Endless payment</h4>
+        <h4 class="font-extrabold text-[63px] ml-[200px] mb-[-25px] text-black">Possibilities
+            <span class="font-extrabold text-[63px] mb-[20px] pr-[200px] text-[#fb9129]">for</span>
+        </h4>
+        <h4 class="font-extrabold text-[63px] ml-[200px] mb-[-70px] pr-[200px] text-[#fb9129]">enterprises</h4>
+        <br><br><br><br><br>
+
+       <div class="flex pl-[190px] pr-[190px] w-[100%] justify-between gap-[10px]">
+
+          <div class="w-[33.33%] mt-[120px]">
+            <h6 class="font-semibold text-[19px] mb-[17px]">Online Checkout</h6>
+            <p class="pr-[0] mr-[25px] mb-[27px] text-[16px] font-light">Our online checkout features
+                our smart payment ordering system, incredible speed, 
+                and beautiful simplicity. It's designed to grow your revenue and provide the best
+                payment experience to your customers.
+            </p>
+            <button class="bg-black border-black-1 rounded-[9px] text-white text-[11px] font-medium w-[100px] h-[40px]">Get started</button>
+          </div>
+
+          <div class="w-[33.33%] mr-[10px]">
+            <img src="Tailwindimages\flutterPhone2.png" style="width:290px; height:530px;">
+          </div>
+
+          <div class="block w-[33.33%] mt-[50px] ml-[20px] pr-[20px]">
+
+                <div class="mb-[80px] pr-[20px]">
+                   <h6 class="font-semibold text-[19px] mb-[18px]">Accept payments</h6>
+                   <p class="text-[16px] font-light mb-[22px]">Easily receive money from anyone, 
+                        anywhere in the world via our multitude 
+                        of secure payment methods.
+                   </p>
+                   <a href="" class="text-[13px] text-orange-600 font-semibold">Learn more ></a>
+                </div>
+
+                <div>
+                   <h6 class="font-semibold text-[19px] mb-[18px]">Transfers (Payout)</h6>
+                   <p class="text-[16px] font-light pr-[20px] mb-[22px]">Make single or bulk transfers to
+                      bank accounts from your Flutterwave dashboard.
+                    </p>
+                    <a href="" class="text-[13px] text-orange-600 font-semibold">Learn more ></a>
+                </div>
+
+          </div>
+       </div> <br><br><br><br><br><br><br>
+
+       <div class="bg-gray-50 w-[100%] pt-[100px] border-gray-700">
+        <h4 class="font-extrabold font-headfont text-[63px] ml-[200px] mb-[-20px] text-black">Endless payment</h4>
+        <h4 class="font-extrabold text-[60px] ml-[200px] mb-[-25px] text-black">Possibilities for every</h4>
+        <h4 class="font-extrabold text-[60px] ml-[200px] mb-[-70px] pr-[200px] text-[#35a162] font-headfont">Small Business.</h4>
+        <div class="flex gap-[20px]">
+            <div class="block pl-[280px] mt-[230px] mr-[-30px] w-1/2">
+                <h6 class="font-semibold text-[19px] mb-[17px]">Store</h6>
+                <p class="pr-[50px] mr-[25px] mb-[27px] text-[16px] font-light">Create a free ecommerce website
+                   and start selling worldwide with just a few clicks.
+                </p>
+                <button class="bg-black border-black-1 rounded-[9px] text-white text-[11px] font-medium
+                    w-[100px] h-[40px]">Start selling
+                </button>
+            </div>
+
+            <div class=" pr-[130px] mt-[150px] w-1/2">
+                <img src="Tailwindimages\flutter3.png" style="width:410px; height:530px;">
+            </div>
+        </div>
+
+        <div class="flex gap-[70px] pl-[195px]">
+            <div class="block relative bottom-[74px]">
+                <img src="Tailwindimages\flutter4.png" style="width:515px; height:520px; z-index:10; margin-right:100px;">
+                <p class="text-[14px] mt-[15px] ml-[50px]" style="font-family: 'Moderat', sans-serif;">A platform for you, whether you’re a big business or a 
+                    <span class="text-[#35a162]">solo artist.</span>
+                </p>
+            </div>
+
+            <div class="block mt-[60px]">
+                <div class="mb-[80px] pr-[10px] w-1/2">
+                   <h6 class="font-semibold text-[19px] mb-[18px]">Invoices</h6>
+                   <p class="text-[16px] font-light mb-[22px]">Generate professional invoices for your 
+                        customers and get paid from anywhere.
+                   </p>
+                   <a href="" class="text-[13px] text-orange-600 font-semibold">Get started ></a>
+                </div>
+
+                <div class="pr-[10px] w-1/2">
+                   <h6 class="font-semibold text-[19px] mb-[18px]">Payment links</h6>
+                   <p class="text-[16px] font-light mr-[-50px] mb-[22px]">Receive one-off or recurring payments 
+                        from anyone, anywhere, via your unique payment link.
+                    </p>
+                    <a href="" class="text-[13px] text-orange-600 font-semibold">Learn more ></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="block mt-[70px] pl-[200px] pr-[200px]">
+            <p class="text-[60px] pr-[30px] font-mymoderat">Let’s play to our strengths, shall we? You focus on bringing your amazing ideas to life 
+                and we focus on providing all the <span class="text-[#35a162]">commerce tools</span> you need.
+            </p>
+            <button class="bg-black mt-[30px] mb-[132px] border-black-1 rounded-[9px] text-white text-[11px] font-medium
+                w-[130px] h-[60px]">Okay, let's go
+            </button>
+        </div>
+
+        <div class="bg-[#1d1d1d] block pt-[115px] pb-[50px]">
+            <h4 class="font-extrabold text-[61px] ml-[370px] mb-[-25px] text-white">Endless payment</h4>
+            <h4 class="font-extrabold text-[61px] ml-[390px] mb-[-30px] text-white">Possibilities for</h4>
+            <h4 class="font-extrabold text-[61px] ml-[390px] mb-[-70px] pr-[200px] text-white">every 
+                <span class="text-[#f1a5c2]">individual</span>
+            </h4>
+            <p class="text-[17px] text-center mt-[100px] ml-[380px] mr-[372px] text-white">Flutterwave offers a 
+                host of seamless products for individuals, ensuring smooth transactions and efficient money management.
+            </p>
+            <div class="flex mt-[40px] px-[140px] card-container" style="height:317px;">
+                <div class="bg-[#313131] rounded-[16px] text-left pt-[40px] pl-[45px] pr-[30px] card" style="width:48vw;
+                    height:235px; position:relative; z-index:1; box-shadow: 0px 25px 50px rgba(0, 0, 0, .8);">
+                    <h6 class="text-[16px] text-white font-medium mb-[17px]">Send money to loved ones</h6>
+                    <p class="text-[12.5px] pr-[35px] text-white" style="line-height:1.45rem;">Experience the convenience and security of Send, enabling you to effortlessly and securely transfer 
+                        funds to your beloved ones residing overseas. Begin sharing financial support with the ones who hold
+                        significance in your life right <a href="" class="underline">here</a>
+                    </p>
+                </div>
+                <div class="bg-[#313131] rounded-[16px] text-align ml-[-190px] pt-[40px] pl-[45px] pr-[30px] card" style="width:48vw;
+                    height:235px; position:relative; z-index:2; box-shadow: 0px 25px 50px rgba(0, 0, 0, .8);">
+                    <h6 class="text-[16px] text-white font-medium mb-[17px]">Shop online</h6>
+                    <p class="text-[12.5px] pr-[35px] text-white" style="line-height:1.45rem;">Explore a world of possibilities as you Discover, Shop, and have your purchases conveniently 
+                        delivered from your cherished online businesses. Embark on a secure shopping journey and relish 
+                        the joy of acquiring great items from amazing small businesses, right <a href="" class="underline">here</a>
+                    </p>
+                </div>
+                <div class="bg-[#313131] rounded-[16px] text-align ml-[-190px] pt-[40px] pl-[45px] pr-[30px] card" style="width: 48vw;
+                    height:235px; position:relative; z-index:3; box-shadow: 0px 25px 50px rgba(0, 0, 0, .8);">
+                    <h6 class="text-[16px] text-white font-medium mb-[17px]">Find events and Buy tickets</h6>
+                    <p class="text-[12.5px] pr-[20px] text-white" style="line-height:1.45rem;">Browse upcoming events and secure your ticket 
+                        on our Afritickets platform <a href="" class="underline">here</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="block pt-[115px] pl-[200px]">
+            <h4 class="font-extrabold text-[60px] mb-[-25px]">Well documented and</h4>
+            <h4 class="font-extrabold text-[60px] mb-[-20px]">easy-to-use <span class="text-[#eb7da7]">APIs</span> for</h4>
+            <h4 class="font-extrabold text-[60px] mb-[30px] text-[#eb7da7]">developers</h4>
+            <p class="text-[18px] font-400 pr-[540px] mb-[30px]">We have done the core payments integrations and abstractions,
+                so your team can easily integrate with our APIs and access multiple payment functionalities.
+            </p>
+            <ul>
+                <li class="flex mb-[17px] text-[14px]"><img src="Tailwindimages\flutterlist.png" style="width:16px; height:9px; margin-top:10px; margin-right:10px;">Quick transfers</li>
+                <li class="flex mb-[17px] text-[14px]"><img src="Tailwindimages\flutterlist.png" style="width:16px; height:9px; margin-top:10px; margin-right:10px;">Initiate one-time and recurring payments</li>
+                <li class="flex mb-[17px] text-[14px]"><img src="Tailwindimages\flutterlist.png" style="width:16px; height:9px; margin-top:10px; margin-right:10px;">Payment verification</li>
+                <li class="flex mb-[17px] text-[14px]"><img src="Tailwindimages\flutterlist.png" style="width:16px; height:9px; margin-top:10px; margin-right:10px;">Instant virtual cards creation</li>
+                <li class="flex mb-[25px] text-[14px]"><img src="Tailwindimages\flutterlist.png" style="width:16px; height:9px; margin-top:10px; margin-right:10px;">Customer verification</li>
+            </ul>
+            <button class="bg-black mt-[30px] mb-[132px] border-black-1 rounded-[9px] text-white text-[12px] font-medium
+                w-[160px] h-[60px]">Read the API docs
+            </button>
+        </div>
+       </div>
+
+       <div class="block pl-[200px]">
+        <h4 class="font-extrabold text-[60px] mt-[120px]">Our <span class="text-[#6672c7]">global</span> reach</h4>
+        <div class="flex mb-[250px] mt-[70px]">
+            <img src="Tailwindimages\sidedots.png" style="height:430px; margin-right:30px;">
+            <div class="block">
+                <div class="mb-[47px]">
+                    <h5 class="text-[#00abab] font-bold mb-[8px]">30+ Currencies</h5>
+                    <p class="text-[12.5px] font-normal">We accept payments in more than thirty currencies.</p>
+                </div>
+                <div class="mb-[47px]">
+                    <h5 class="font-bold mb-[8px]">20M+ API calls</h5>
+                    <p class="text-[12.5px] font-normal">API calls per day, peaking at 231 requests per second.</p>
+                </div>
+                <div class="mb-[47px]">
+                    <h5 class="font-bold mb-[8px]">500k+ payments daily</h5>
+                    <p class="text-[12.5px] font-normal">Average number of payments processed daily.</p>
+                </div>
+                <div class="">
+                    <h5 class="font-bold mb-[8px]">15+ payment options</h5>
+                    <div class="flex">
+                        <ul class="mr-[70px]">
+                            <li class="text-[12.5px] font-normal mb-[10px]">Debit & Credit cards</li>
+                            <li class="text-[12.5px] font-normal mb-[10px]">Mobile money</li>
+                            <li class="text-[12.5px] font-normal mb-[10px]">M-Pesa</li>
+                            <li class="text-[12.5px] font-normal mb-[10px]">Bank Transfer</li>
+                        </ul>
+                        <ul>
+                            <li class="text-[12.5px] font-normal mb-[10px]">Bank Account</li>
+                            <li class="text-[12.5px] font-normal mb-[10px]">POS</li>
+                            <li class="text-[12.5px] font-normal mb-[10px]">VISA QR</li>
+                            <li class="text-[12.5px] font-normal mb-[10px]">USSD</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-[-50px]">
+                <div class="rounded-[100%] bg-[#262c55] ml-[100px] w-[45%] h-[95%] overflow-hidden absolute flex globeimg">
+                    <img src="Tailwindimages\flutterGlobe.png" style="width:900px; height:520px; margin-top:35px; position:absolute;">
+                    <img src="Tailwindimages\flutterGlobe.png" style="width:900px; height:520px; margin-top:35px; position:absolute;">
+                </div>
+            </div>
+        </div>
+       </div>
+
+       <div class="px-[200px]">
+        <div class="bg-[#1d1d1d] w-[100%] h-[370px] rounded-[20px] pl-[135px] pt-[65px]" 
+            style="box-shadow: 0px 25px 50px rgba(29, 29, 29, .5);">
+            <h4 class="text-[40px] text-white font-extrabold mb-[20px]" style="font-family: Georgia, 
+                'Times New Roman', Times, serif;">Ready to get started?
+            </h4>
+            <p class="text-white mb-[60px] pr-[200px] text-[17px]">Create an account and instantly start 
+                accepting payments, selling your beautiful products online and building financial tools.
+            </p>
+            <div class="flex gap-[40px]">
+                <button class="bg-white border-black-1 rounded-[9px] text-black text-[12px] font-medium
+                    w-[105px] h-[50px]">Get started
+                </button>
+                <a href="" class="text-white text-[13px] font-normal mt-[14px]">Contact sales ></a>
+            </div>
+        </div>
+       </div>
+
+       <div class="flex pl-[200px] pt-[180px] mb-[40px]">
+        <div class="pr-[75px]">
+            <h6 class="mb-2 text-[14px]" style="font-family: 'Moderat', sans-serif; font-weight: 500;">Products</h6>
+            <ul>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Collect Payments</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Send Money</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Store</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Payment Links</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Invoices</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Capital</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Grow</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Card Issuing</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">FaaS</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Disha</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Send App</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Tuition</a></li>
+            </ul>
+        </div>
+        <div class="pr-[10px]">
+            <h6 class="mb-2 text-[14px]" style="font-family: 'Moderat', sans-serif; font-weight: 500;">Resources</h6>
+            <ul>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Pricing</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Support</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Blog</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Integrations</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Why you got charged</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Cookie settings</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Payment protection promise</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Dashboard Guide</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">White Papers</a></li>  
+            </ul>
+        </div>
+        <div class="pr-[60px]">
+            <h6 class="mb-2 text-[14px]" style="font-family: 'Moderat', sans-serif; font-weight: 500;">Developers</h6>
+            <ul>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">API Documentation</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">API Reference</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">API Status</a></li>
+            </ul>
+        </div>
+        <div class="pr-[110px]">
+            <h6 class="mb-2 text-[14px]" style="font-family: 'Moderat', sans-serif; font-weight: 500;">Company</h6>
+            <ul>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Customers</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Careers</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Press</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Covid 19</a></li>
+            </ul>
+        </div>
+        <div class="pr-[75px]">
+            <h6 class="mb-2 text-[14px]" style="font-family: 'Moderat', sans-serif; font-weight: 500;">Contact</h6>
+            <ul>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">@hiflutterwavego.com</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">+234-201-8889595</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">0700-FLUTTERWAVE</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">X Support</a></li>
+                <li class="mb-[13px]"><a href="" class="text-[13px] font-light text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">Our call lines are available 24/7.</a></li> 
+            </ul>
+        </div>
+       </div>
+
+       <div class="pl-[200px] pr-[200px]">
+        <div class="flex pt-[20px] pb-[25px]" style="border-top:1px solid #f3f3f3; border-bottom:1px solid #f3f3f3;">
+        <div class="flex gap-[6px] mr-[200px]">
+            <img src="Tailwindimages\flutterNig.png" style="width:17px; height:17px;">
+            <p class="text-[12px]">Nigeria</p>
+            <img src="Tailwindimages\arrowdown.png" style="width:10px; height:5px; margin-top:8px;">
+        </div>
+        <div class="ml-[180px]">
+            <a href="" class="text-[12px] text-[#1d1d1d] hover:text-[#009a46] mr-[20px]" style="transition:color .3s ease;">X (formerly Twitter)</a>
+            <a href="" class="text-[12px] text-[#1d1d1d] hover:text-[#009a46] mr-[20px]" style="transition:color .3s ease;">Facebook</a>
+            <a href="" class="text-[13px] text-[#1d1d1d] hover:text-[#009a46] mr-[20px]" style="transition:color .3s ease;">Instagram</a>
+            <a href="" class="text-[13px] text-[#1d1d1d] hover:text-[#009a46] mr-[20px]" style="transition:color .3s ease;">Youtube</a>
+            <a href="" class="text-[13px] text-[#1d1d1d] hover:text-[#009a46]" style="transition:color .3s ease;">LinkedIn</a>
+        </div>
+       </div>
+       <div class="flex mt-2.5">
+            <a href="" class="text-[12.5px] text-[#1d1d1d] hover:text-[#009a46] mr-[60px]">Privacy notice</a>
+            <a href="" class="text-[12.5px] text-[#1d1d1d] hover:text-[#009a46] mr-[60px]">Terms of use</a>
+            <a href="" class="text-[12.5px] text-[#1d1d1d] hover:text-[#009a46] mr-[60px]">Cookie notice</a>
+            <a href="" class="text-[12.5px] text-[#1d1d1d] hover:text-[#009a46] mr-[75px]">Merchant service agreement</a>
+            <a href="" class="text-[12.5px] text-[#1d1d1d] hover:text-[#009a46] mr-[60px]">IMS policy</a>
+            <a href="" class="text-[12.5px] text-[#1d1d1d] hover:text-[#009a46] ">Send App licenses</a>
+       </div>
+       <p class="text-[12.5px] text-[#1d1d1d] mt-5 mb-7">© Flutterwave Technology Solutions Limited is Registered with Central Bank of Nigeria</p>
+       </div>
+    </body>
+
+</html>
